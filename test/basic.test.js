@@ -438,7 +438,7 @@ describe('Basic Tests', () => {
       assert.equal(request.headers['user-agent'], 'lightMyRequest')
       assert.deepStrictEqual(
         request.headers['x-multi'],
-        'just-the-first,and-the-second'
+        'just-the-first, and-the-second'
       )
       assert.equal(request.headers.host, 'localhost:80')
       assert.equal(request.headers['content-length'], '15')
